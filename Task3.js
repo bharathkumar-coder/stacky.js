@@ -139,7 +139,7 @@ function add(a) {
   };
 }
 
-console.log("\nTask 11 Output:");
+console.log("Task 11 Output:");
 console.log(add(10)(20)(30));
 
 
@@ -162,11 +162,11 @@ marks(80, 90, 70, 60);
 
 
 // Challenge Task – Employee Registration
-function register(name, role, skills) {
+function register(name, role, ...skills) {
   console.log("Name:", name);
   console.log("Role:", role);
   console.log("Skills:", skills.join(" "));
 }
 
 console.log("Challenge Task Output:");
-register("Naveen", "Frontend", ["HTML", "CSS", "JS", "React"]);
+register("Naveen", "Frontend", "HTML", "CSS", "JS", "React");
